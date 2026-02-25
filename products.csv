@@ -1,0 +1,11 @@
+product_id,product_name,category,price,stock,description
+1,Laptop Pro,Electronics,1299.99,15,High-performance 15-inch laptop with Intel i9
+2,Wireless Mouse,Electronics,29.99,150,Ergonomic wireless mouse with USB receiver
+3,USB-C Cable,Accessories,12.99,500,1.5m USB-C charging and data cable
+4,Monitor 27",Electronics,399.99,45,4K UHD 27-inch monitor with USB-C
+5,Mechanical Keyboard,Electronics,149.99,75,RGB mechanical keyboard with Cherry MX switches
+6,Desk Lamp,Office,45.99,60,LED desk lamp with adjustable brightness
+7,Laptop Stand,Accessories,34.99,120,Aluminum laptop stand for better posture
+8,Webcam HD,Electronics,79.99,85,1080p HD webcam with built-in microphone
+9,Phone Case,Accessories,19.99,200,Durable silicone phone case with screen protector
+10,External SSD 1TB,Storage,89.99,95,Portable 1TB external SSD with USB 3.1
